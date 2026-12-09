@@ -1,20 +1,20 @@
 {
-  "name": "gzip_stream",
-  "package": "gzip-stream",
-  "version": "1.0.0",
-  "title": "مكتبة gzip_stream — مكتبة gzip_stream للغة APL للغة APL",
-  "description": "مكتبة gzip_stream للغة APL. كلمات عربية للغة APL تلف حزمة gzip_stream.",
-  "entry": "gzip_stream_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gzip-stream"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gzip_stream"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gzip_stream"
+ "name": "gzip_stream",
+ "package": "gzip-stream",
+ "version": "1.0.0",
+ "title": "مكتبة gzip_stream للغة APL",
+ "description": "مكتبة gzip_stream للغة APL. كلمات عربية للغة APL تلف حزمة gzip_stream.",
+ "entry": "gzip_stream_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gzip-stream"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gzip_stream"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gzip_stream"
 }
