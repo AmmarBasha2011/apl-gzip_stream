@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة gzip_stream للغة APL
 
 مكتبة gzip_stream للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gzip_stream`.
